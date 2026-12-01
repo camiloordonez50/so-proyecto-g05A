@@ -303,12 +303,12 @@ El video debe ser continuo, sin cortes, y cada integrante debe mostrar su partic
 
 En esta sección se registra el trabajo realizado por cada integrante del Grupo 05A.
 
-| Integrante | Actividades realizadas | Commits |
+| Integrantes | Actividades realizadas | Commits |
 |---|---|---|
-| Integrante 1 | Instalación y configuración de Zorin OS. | 2 |
-| Integrante 2 | Instalación y configuración de Fedora Server. | 2 |
-| Integrante 3 | Configuración de red y conexión SSH. | 2 |
-| Integrante 4 | Instalación de herramientas, instantáneas, capturas y documentación. | 2 |
+| Camilo | Instalación y configuración de Zorin OS. | 2 |
+| Yur | Instalación y configuración de Fedora Server. | 2 |
+| Camilo y Yur | Configuración de red y conexión SSH. | 2 |
+| Camilo y Yur | Instalación de herramientas, instantáneas, capturas y documentación. | 2 |
 
 Los nombres y las actividades deben actualizarse según la participación real de cada integrante.
 
