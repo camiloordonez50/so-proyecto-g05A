@@ -295,7 +295,7 @@ El video debe ser continuo, sin cortes, y cada integrante debe mostrar su partic
 7. Mostrar las instantáneas.
 8. Mostrar el archivo codigo_sprint1.txt en las dos máquinas, ejecutando cat ~/codigo_sprint1.txt y date.
 
-*Enlace del video:* [Agregar aquí el enlace de YouTube público o no listado.]
+*Enlace del video:* [](https://youtu.be/Y-4b88D29xE)
 
 ---
 
