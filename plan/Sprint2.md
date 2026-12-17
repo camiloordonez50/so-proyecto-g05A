@@ -1,5 +1,5 @@
 # Proyecto Sprint 2 - YD05-V86Y
-**Grupo 5A:** Camilo y Yurbreiner  
+**Grupo 5A:** Camilo y YurBrainer  
 **Entorno:** Cliente Zorin OS — Servidor Fedora Server (`192.168.56.101`)
 
 ---
