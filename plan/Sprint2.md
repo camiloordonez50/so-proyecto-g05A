@@ -1,5 +1,4 @@
 # Proyecto Sprint 2 - YD05-V86Y
-**Grupo 5A:** Camilo y YurBrainer  
 **Entorno:** Cliente Zorin OS — Servidor Fedora Server (`192.168.56.101`)
 
 ---
@@ -81,3 +80,11 @@ repositorio/
 * **Repositorio Docker Hub:** `juanca070/web-grupo5a:v1`
 * **Endpoint Local (Fedora):** `http://localhost:8080`
 * **Endpoint Remoto (Zorin OS):** `http://192.168.56.101:8080`
+
+---
+
+*Grupo:* 05A  
+*Miembro:* Yur Brainer Montenegro Villada - 2560738-2724  
+*Miembro:* Juan Camilo Ordoñez Castro - 2560864-2724
+*Proyecto:* Sprint 2 – Sitio
+*Distribuciones:* Zorin OS 17.3 Core y Fedora Server 44  
