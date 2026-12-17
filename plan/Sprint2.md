@@ -5,6 +5,8 @@
 
 ## Descripción General
 Documentación técnica y evidencias de ejecución correspondientes al **Sprint 2** del proyecto **YD05-V86Y**, abarcando la administración remota mediante SSH, automatización gráfica con Zenity, monitoreo de recursos y procesos, y el despliegue contenerizado con Docker sobre Fedora Server.
+
+
 *Enlace del video:* https://youtu.be/kyLseEwMzXs
 ---
 
