@@ -8,8 +8,8 @@ Dice quién hace qué. El docente lo usa en dos momentos: para revisar los commi
 
 | Integrante | Rol | Qué hace | Archivos o carpeta propios |
 |---|---|---|---|
-| Camilo | Coordinación y repositorio | Crea el repositorio, revisa que los commits cumplan, junta las páginas del sitio y entrega el enlace en el campus | README.md, plan/ |
-| Yur | Máquinas virtuales y red | Instala las dos VMs con particionado manual, configura la red, SSH y las instantáneas | sprint-1.md, carpeta capturas-vm/ |
+| Yur | Coordinación y repositorio | Crea el repositorio, revisa que los commits cumplan, junta las páginas del sitio y entrega el enlace en el campus | README.md, plan/ | 
+| Camilo | Máquinas virtuales y red | Instala las dos VMs con particionado manual, configura la red, SSH y las instantáneas | sprint-1.md, carpeta capturas-vm/ |
 | Camilo y Yur | Docker, scripts y sitio web | Escribe los dos scripts, el Dockerfile y el YAML de Kubernetes, y los videos | scripts/, docker/, sprint-3.md |
 
 Con solo 2 integrantes se juntan los seis roles sugeridos (coordinación y repositorio; máquinas virtuales y red; seguridad y usuarios; scripts y procesos; Docker; sitio web y videos). Por esa razon se decidio en la 3 parte que ambos la realicemos para que nadie tenga una sobrecarga de trabajo
