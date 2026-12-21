@@ -1,6 +1,6 @@
 # Sprint 3 · Cierre
 
-> **Grupo 5 (`g05`) — Sistemas Operativos.** Documentación de cierre del último sprint: un apartado por cada punto, con lo que se hizo, los comandos, las capturas y una explicación corta. Las capturas se describen entre corchetes; en su sitio van las imágenes reales, completas, con el prompt y la fecha. [Volver al inicio](./)
+> **Grupo 5 (`g05A`) — Sistemas Operativos.** Documentación de cierre del último sprint: un apartado por cada punto, con lo que se hizo, los comandos, las capturas y una explicación corta. Las capturas se describen entre corchetes; en su sitio van las imágenes reales, completas, con el prompt y la fecha. [Volver al inicio](./)
 
 - **Qué se pide en este sprint (5 puntos):** Dockerfile, contenedor, Docker Hub, Kubernetes y sitio web.
 - **Qué se entrega en el campus:** el enlace de este sitio.
